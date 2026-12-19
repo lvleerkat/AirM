@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AirM</string>
+    <string name="accessibility_summary">Control your phone with air hand gestures</string>
+    <string name="accessibility_description">AirM lets you control this phone with hand gestures seen by the front camera. When enabled, it draws a cursor and buttons on screen and performs taps, long presses, drags, scrolls and navigation actions (Back, Home, Recents) on your behalf, but only while you have armed it with a gesture. It does not read what is on your screen. All camera processing happens on this device: AirM has no internet permission and never saves or sends camera images.</string>
+    <string name="notif_channel_name">Hand tracking</string>
+    <string name="notif_title">AirM is watching for your hand</string>
+    <string name="notif_text">Camera is processed on-device only. Tap Stop to turn off.</string>
+    <string name="notif_stop">Stop</string>
+</resources>

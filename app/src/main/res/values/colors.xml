@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="airm_bg">#FF0E1116</color>
+    <!-- Fire engine red -->
+    <color name="airm_accent">#FFCE2029</color>
+    <color name="ic_launcher_background">#FF0E1116</color>
+</resources>
